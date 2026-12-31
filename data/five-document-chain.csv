@@ -1,0 +1,6 @@
+document,the_rule_that_must_match,notes
+"Nameplate (photographed)","The source of truth - read it physically, photograph it","Manufacture year and serial number; if the year is unreadable, age becomes unprovable"
+"Commercial invoice","Full serial, model, manufacture year","Same serial and year as the nameplate, character for character"
+"Packing list","Serial per crate, crate weights","Consistent with bill of lading"
+"Bill of lading","Container and crate references","Consistent with the packing list"
+"Condition / age certificates","CEC for India; efficiency evidence for Vietnam's semiconductor scope; IEC 60204-1 for Indonesia; DoC for the EU","Enter the serial by hand into each document, then cross-read all five before the container is sealed"
